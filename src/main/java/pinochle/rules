@@ -5,6 +5,8 @@ Trick based game
 
 How to Play
 
+In four person Pinochle the players form teams of two. Partners sit across from each other
+
 Shuffling:
 the dealer shuffles the card then has the person on their right cut them.
 
@@ -13,10 +15,65 @@ the dealer passes cards in groups of 1 or 3 to each player in turn starting with
 the player to the left of the dealer ending with the dealer, dealing until all cards are dealt.
 each player should have 12 cards.
 
-Bidding:
+Note: If a player has been passed a combination of 7 Jacks and Nines they can request a redeal
+with the approval of their partner.
+
+Bidding/Auction:
+Note: When bidding you are betting how many point you will with this hand.
+
 Bidding begins with the player to the left of the dealer then players bid clockwise with dealer being last.
 the first bidder can Pass (choose not to bid this hand) or Open (start the bidding at the lowest bid of 250)
 if the first bidder passes the first player that wishes to bid will Open.
 the following players can either Pass or declare a point value above 250 they wish to bid.
 each bidder must bid higher than the previous bidder or pass.
-the play
+the last player to bid wins the bid and declares the trump suit.
+The score keeper notes who won the bid and total bid.
+
+Note: If no player wants to bid. The player to the right of the dealer will ask the dealer "bid or bunch"
+If the dealer doesn't want to bid the cards will be shuffled and redelt following the steps above.
+
+Passing:
+the partner of the player who wins the bid passes four cards to them and receives 4 cards in return.
+
+Note: General rule of thumb for the partner is to pass trump cards and aces.
+If not possible try to send cards that will increase total meld.
+Note: General rule of thumb for the bid winner is to return losers(cards that can only lose tricks).
+Or for advanced players to return cards that will take losers so no points are lost.
+
+Meld:
+After the cards are returned to the partner, all players lay down any meld they have.
+The score keeper takes note of each teams total meld.
+
+Playing the Hand:
+the player who won the bid plays the first card. The goal is to take as many tricks as possible
+and meet/exceed the bid or prevent the other team from meeting the bid.
+
+After the Hand:
+The cards are gathered and passed to the player left of the dealer.
+This player shuffles the deck. Repeat previous steps.
+
+Scoring:
+Each card can only count for one type of meld
+
+Class A (trump):
+Run:                      A,10,K,Q,J     Points: 150
+Marriage(Royal):          K,Q            Points: 40
+Double Marriage(Royal):   K,K,Q,Q        Points: 300
+Marriage(Other Suit):     K,Q            Points: 20
+Dix(pronounced deece):    9              Points: 10
+
+Class B:
+Same card in each suit
+
+Single Aces:     100
+Double Aces:     1000
+Single Kings:    80
+Double Kings:    800
+Single Queens:   60
+Double Queens:   600
+Single Jacks:    40
+Double Jacks:    400
+
+Class C:
+Single Pinochle:    Q of Spades, J of Diamonds     Points: 40
+Double Pinochle:    Q,Q,J,J                        Points: 300
