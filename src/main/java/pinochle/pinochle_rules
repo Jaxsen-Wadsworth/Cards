@@ -1,6 +1,6 @@
 48 card deck
 Cards: (high)A, 10, K, Q, J, 9(Low)
-Suits: Diamond Spade Heart Club
+Suits: ♦ Diamonds, ♠ Spades, ♥ Hearts, ♣ Clubs
 Trick based game
 
 How to Play
@@ -75,5 +75,5 @@ Single Jacks:    40
 Double Jacks:    400
 
 Class C:
-Single Pinochle:    Q of Spades, J of Diamonds     Points: 40
-Double Pinochle:    Q,Q,J,J                        Points: 300
+Single Pinochle:    Q♠ Spades, J♦ Diamonds     Points: 40
+Double Pinochle:    Q♠,Q♠,J♦,J♦                Points: 300

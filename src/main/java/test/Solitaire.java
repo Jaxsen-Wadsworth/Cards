@@ -39,16 +39,6 @@ public class Solitaire {
         }
     }
 
-//    public void displayTableau() {
-//        System.out.println("Tableau:");
-//        for (int i = 0; i < tableau.size(); i++) {
-//            System.out.print("Pile " + (i + 1) + ": ");
-//            for (String card : tableau.get(i)) {
-//                System.out.print(card + " ");
-//            }
-//            System.out.println();
-//        }
-//    }
 public void displayTableau() {
     // Find the tallest pile
     int maxHeight = tableau.stream().mapToInt(Stack::size).max().orElse(0);
@@ -65,7 +55,6 @@ public void displayTableau() {
         System.out.println();
     }
 }
-
 
     public void moveCard(int fromPile, int toPile) {
         if (fromPile < 1 || fromPile > 7 || toPile < 1 || toPile > 7) {
